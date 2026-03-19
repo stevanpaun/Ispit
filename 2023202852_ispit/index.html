@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Prodavnica igračaka</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+<h2>Prodavnica igračaka</h2>
+
+<div>
+<a href="cart.html">Korpa</a>
+<a href="profile.html">Profil</a>
+<a id="authLink" href="login.html">Login</a>
+</div>
+
+</header>
+
+<div class="container">
+
+<h3>Pretraga</h3>
+
+<input id="search" placeholder="Naziv ili opis">
+
+<select id="tip">
+<option value="">Tip</option>
+<option value="slagalica">Slagalica</option>
+<option value="figura">Figura</option>
+<option value="slikovnica">Slikovnica</option>
+<option value="plišana">Plišana</option>
+</select>
+
+<select id="grupa">
+<option value="">Ciljna grupa</option>
+<option value="dečak">Dečak</option>
+<option value="devojčica">Devojčica</option>
+<option value="svi">Svi</option>
+</select>
+
+<input id="maxCena" placeholder="Max cena">
+
+<button onclick="filter()">Filtriraj</button>
+
+<h3>Igračke</h3>
+
+<div id="toyList"></div>
+
+</div>
+
+<script type="module" src="js/app.js"></script>
+<script>
+
+const link = document.getElementById("authLink");
+
+if(localStorage.getItem("loggedIn") === "true"){
+
+link.innerText = "Logout";
+
+link.href = "#";
+
+link.onclick = function(){
+
+localStorage.removeItem("loggedIn");
+
+alert("Uspešno ste se odjavili");
+
+location.reload();
+
+}
+
+}
+
+</script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+body{
+font-family: Arial, Helvetica, sans-serif;
+margin:0;
+background:#f4f6f9;
+}
+
+/* HEADER */
+
+header{
+background:#2c3e50;
+color:white;
+padding:15px 30px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+header h2{
+margin:0;
+}
+
+header a{
+color:white;
+margin-left:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+header a:hover{
+text-decoration:underline;
+}
+
+/* CONTAINER */
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:20px;
+}
+
+/* FILTER BAR */
+
+.container input,
+.container select{
+padding:8px;
+margin:5px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+.container button{
+padding:8px 14px;
+background:#3498db;
+border:none;
+color:white;
+border-radius:6px;
+cursor:pointer;
+}
+
+.container button:hover{
+background:#2980b9;
+}
+
+/* GRID ZA IGRACKE */
+
+#toyList{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:20px;
+}
+
+/* KARTICA IGRACKE */
+
+.toy{
+background:white;
+border-radius:10px;
+padding:15px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+transition:0.2s;
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+}
+
+.toy:hover{
+transform:translateY(-5px);
+box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+.toy h3{
+margin-top:0;
+color:#2c3e50;
+}
+
+.toy p{
+font-size:14px;
+margin:5px 0;
+}
+
+.toy button{
+margin-top:10px;
+background:#27ae60;
+}
+
+.toy button:hover{
+background:#1e874b;
+}
+
+/* KORPA */
+
+#cartList{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:20px;
+}
+
+#total{
+margin-top:20px;
+font-size:20px;
+color:#2c3e50;
+}
+
+/* FORME LOGIN / REGISTER */
+
+.container h2{
+margin-top:0;
+}
+
+.container input{
+display:block;
+width:100%;
+max-width:400px;
+margin-bottom:10px;
+}
+
+.container form button{
+width:150px;
+}
